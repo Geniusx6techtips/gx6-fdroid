@@ -1,0 +1,21 @@
+Categories:
+  - Internet
+  - System
+License: MIT
+AuthorName: GeniusX6 (Adhip Pandey)
+WebSite: https://github.com/Geniusx6techtips/gx6-remote
+SourceCode: https://github.com/Geniusx6techtips/gx6-remote
+IssueTracker: https://github.com/Geniusx6techtips/gx6-remote/issues
+Changelog: https://github.com/Geniusx6techtips/gx6-remote/releases
+Name: GX6 Remote
+Summary: Free unlimited remote desktop controller for Android
+Description: |-
+  Control your computer from your Android phone: secure mouse, keyboard and video, native typing, phone-aware layout.
+
+  Completely free and unlimited: no tiers, no device or session limits, no account, no commercial-use detection. Self-host the relay for free, or connect directly. You need the GX6 Remote host on the computer you control — see the source repository.
+
+  Created by GeniusX6 (Adhip Pandey).
+
+  GX6 Remote by GeniusX6 (Adhip Pandey) is an independent, unofficial app. It is not affiliated with, endorsed by, or sponsored by Google, Microsoft, or any remote-desktop vendor. All product and company names are trademarks of their respective owners and are used only to describe compatibility. Android is a trademark of Google LLC. Windows is a trademark of Microsoft.
+CurrentVersion: '1.6'
+CurrentVersionCode: 7

@@ -1,0 +1,1 @@
+Samsung lens fix: only opens camera IDs the phone exposes, hidden lenses reached by zoom ratio with silent auto-fallback. Megapixel selector moved to the top of the viewfinder with real supported sizes only.

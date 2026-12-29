@@ -1,0 +1,6 @@
+Self-hosted health dashboard and auto-fix manager for a Proxmox VE homelab with Home Assistant and a Docker media stack. One-page status with tap-through deep dives, Proxmox discs/SMART/tasks/updates, backup centre, Docker control and logs, widget and fingerprint lock.
+
+You need your own GX6 Sentinel server on your homelab — see the source repository. Free and unlimited.
+Created by GeniusX6 (Adhip Pandey).
+
+GX6 Sentinel by GeniusX6 (Adhip Pandey) is an independent, unofficial app. It is not affiliated with, endorsed by, or sponsored by the Home Assistant project or any other homelab vendor. All product and company names are trademarks of their respective owners and are used only to describe compatibility. GX6 Sentinel (formerly GX6 Watch Tower) is not containrrr/watchtower (the Docker image updater) or any other product named Watchtower, and is not affiliated with them.

@@ -1,0 +1,1 @@
+In-app updater from GitHub Releases: background check, Me > Check for updates, update prompt with changelog summary, download inside the app, one Android Install tap. Apple-device page with saved session and phone-lock protection unchanged.

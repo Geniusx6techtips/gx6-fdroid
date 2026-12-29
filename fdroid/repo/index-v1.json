@@ -1,0 +1,725 @@
+{
+  "repo": {
+    "timestamp": 1798582506000,
+    "version": 20002,
+    "name": "GX6 Apps",
+    "icon": "fdroid-icon.png",
+    "address": "https://geniusx6techtips.github.io/gx6-fdroid/fdroid/repo",
+    "description": "Free and unlimited GX6 Android apps by GeniusX6 (Adhip Pandey): GX6 Find, GX6 Remote, GX6 Cam, GX6 Sound and GX6 Sentinel. Updates and changelogs published here."
+  },
+  "requests": {
+    "install": [],
+    "uninstall": []
+  },
+  "apps": [
+    {
+      "authorName": "GeniusX6 (Adhip Pandey)",
+      "categories": [
+        "Multimedia"
+      ],
+      "changelog": "https://github.com/Geniusx6techtips/gx6-cam/releases",
+      "suggestedVersionName": "1.4",
+      "suggestedVersionCode": "5",
+      "description": "Full-quality native camera for Android with GX Natural colour. Shoot at your phone's best, then share the original file to any app so the only compression is the one that app does on upload. No in-app-camera preview recording, no recompression.\n\nLens scan with best-main default, megapixel selector, clean zoom pills, GX colour profiles, USB webcam mode. GX6 Cam gets the most from your phone's own camera hardware.\n\nFree and unlimited. No accounts, no ads, no watermarks, no feature locks.\nCreated by GeniusX6 (Adhip Pandey).\n\nGX6 Cam by GeniusX6 (Adhip Pandey) is an independent, unofficial app. It is not affiliated with, endorsed by, or sponsored by Apple, Google, or Samsung. All product and company names are trademarks of their respective owners and are used only to describe compatibility.",
+      "issueTracker": "https://github.com/Geniusx6techtips/gx6-cam/issues",
+      "license": "MIT",
+      "name": "GX6 Cam",
+      "sourceCode": "https://github.com/Geniusx6techtips/gx6-cam",
+      "summary": "Full-quality native camera, share the original file",
+      "webSite": "https://github.com/Geniusx6techtips/gx6-cam",
+      "added": 1798497751000,
+      "icon": "com.geniusx6.gx6cam.5.png",
+      "packageName": "com.geniusx6.gx6cam",
+      "lastUpdated": 1798501865000,
+      "localized": {
+        "en-US": {
+          "description": "Full-quality native camera for Android with GX Natural colour. Shoot at your phone's best, then share the original file to any app so the only compression is the one that app does on upload. No in-app-camera preview recording, no recompression.\n\nLens scan with best-main default, megapixel selector, clean zoom pills, GX colour profiles, USB webcam mode. GX6 Cam gets the most from your phone's own camera hardware.\n\nFree and unlimited. No accounts, no ads, no watermarks, no feature locks.\nCreated by GeniusX6 (Adhip Pandey).\n\nGX6 Cam by GeniusX6 (Adhip Pandey) is an independent, unofficial app. It is not affiliated with, endorsed by, or sponsored by Apple, Google, or Samsung. All product and company names are trademarks of their respective owners and are used only to describe compatibility.\n",
+          "icon": "icon_Uj7aR_6CTX8m5FdueG4CsQ9D6qbYSV9Z4rmGXPqd1f8=.png",
+          "name": "GX6 Cam",
+          "summary": "Full-quality native camera, share the original file",
+          "whatsNew": "New GX6 brand icon and GX Natural colour wording. In-app updater with changelog: background check, update prompt showing what changed, download inside the app, one Android Install tap. Full-quality native camera, free and unlimited, by GeniusX6 (Adhip Pandey).\n"
+        }
+      }
+    },
+    {
+      "antiFeatures": [
+        "NonFreeNet"
+      ],
+      "authorName": "GeniusX6 (Adhip Pandey)",
+      "categories": [
+        "Navigation",
+        "Internet"
+      ],
+      "changelog": "https://github.com/Geniusx6techtips/gx6-find/releases",
+      "suggestedVersionName": "1.5",
+      "suggestedVersionCode": "6",
+      "description": "GX6 Find by GeniusX6 (Adhip Pandey) helps you find your people and devices from your Android phone: Home Assistant people/devices on a map, saved Google Maps sharing links, and a nearby Bluetooth item scan.\n\nFor your Apple devices, GX6 Find opens Apple's own iCloud Find My page inside the app. Sign in once on Apple's own page; the session is saved on this phone only, protected by your phone lock, so reopening goes straight to Apple's page. GX6 Find never sees or stores your Apple password.\n\nHonest limit (NonFreeNet): this app depends on Apple's non-free iCloud service for the Apple-device page. Apple gives Android no Find My API, so no Android app can truly join Apple's Find My network, and AirTags do not appear on iCloud.com (Apple's rule). Apple controls the saved session and may ask you to sign in again sometimes.\n\nFree and unlimited. No ads, no GX6 account, no tracking, no analytics.\nCreated by GeniusX6 (Adhip Pandey).\n\nGX6 Find by GeniusX6 (Adhip Pandey) is an independent, unofficial app. It is not affiliated with, endorsed by, or sponsored by Apple, Google, Samsung, or the Home Assistant project. All product and company names are trademarks of their respective owners and are used only to describe compatibility. Apple, Find My, iPhone, AirTag and AirPods are trademarks of Apple Inc. iCloud is a service mark of Apple Inc.",
+      "issueTracker": "https://github.com/Geniusx6techtips/gx6-find/issues",
+      "license": "MIT",
+      "name": "GX6 Find",
+      "sourceCode": "https://github.com/Geniusx6techtips/gx6-find",
+      "summary": "Find your people and devices; opens Apple's Find My page",
+      "webSite": "https://github.com/Geniusx6techtips/gx6-find",
+      "added": 1798497750000,
+      "icon": "com.geniusx6.gx6find.6.png",
+      "packageName": "com.geniusx6.gx6find",
+      "lastUpdated": 1798582506000,
+      "localized": {
+        "en-US": {
+          "description": "GX6 Find by GeniusX6 (Adhip Pandey) helps you find your people and devices from your Android phone: Home Assistant people/devices on a map, saved Google Maps sharing links, and a nearby Bluetooth item scan.\n\nFor your Apple devices, GX6 Find opens Apple's own iCloud Find My page inside the app. Sign in once on Apple's own page; the session is saved on this phone only, protected by your phone lock, so reopening goes straight to Apple's page. GX6 Find never sees or stores your Apple password.\n\nHonest limit (NonFreeNet): this app depends on Apple's non-free iCloud service for the Apple-device page. Apple gives Android no Find My API, so no Android app can truly join Apple's Find My network, and AirTags do not appear on iCloud.com (Apple's rule). Apple controls the saved session and may ask you to sign in again sometimes.\n\nFree and unlimited. No ads, no GX6 account, no tracking, no analytics.\nCreated by GeniusX6 (Adhip Pandey).\n\nGX6 Find by GeniusX6 (Adhip Pandey) is an independent, unofficial app. It is not affiliated with, endorsed by, or sponsored by Apple, Google, Samsung, or the Home Assistant project. All product and company names are trademarks of their respective owners and are used only to describe compatibility. Apple, Find My, iPhone, AirTag and AirPods are trademarks of Apple Inc. iCloud is a service mark of Apple Inc.\n",
+          "icon": "icon_y9s35ZqHwBJKtkRdvQR49HLqOqtIKoFPnm0Ab6Qif4o=.png",
+          "name": "GX6 Find",
+          "summary": "Find your people and devices; opens Apple's Find My page",
+          "whatsNew": "Stay signed in: sign in once on Apple's page and the session is saved harder on your phone \u2014 across closing the app, restarting the phone and updates \u2014 so reopening goes straight to your devices. Apple sign-in popups fixed, Settings shows saved-session status, plain message if Apple expires it. Password never stored. Free and unlimited, by GeniusX6 (Adhip Pandey).\n"
+        }
+      }
+    },
+    {
+      "authorName": "GeniusX6 (Adhip Pandey)",
+      "categories": [
+        "Internet",
+        "System"
+      ],
+      "changelog": "https://github.com/Geniusx6techtips/gx6-remote/releases",
+      "suggestedVersionName": "1.6",
+      "suggestedVersionCode": "7",
+      "description": "Control your computer from your Android phone: secure mouse, keyboard and video, native typing, phone-aware layout.\n\nCompletely free and unlimited: no tiers, no device or session limits, no account, no commercial-use detection. Self-host the relay for free, or connect directly. You need the GX6 Remote host on the computer you control \u2014 see the source repository.\n\nCreated by GeniusX6 (Adhip Pandey).\n\nGX6 Remote by GeniusX6 (Adhip Pandey) is an independent, unofficial app. It is not affiliated with, endorsed by, or sponsored by Google, Microsoft, or any remote-desktop vendor. All product and company names are trademarks of their respective owners and are used only to describe compatibility. Android is a trademark of Google LLC. Windows is a trademark of Microsoft.",
+      "issueTracker": "https://github.com/Geniusx6techtips/gx6-remote/issues",
+      "license": "MIT",
+      "name": "GX6 Remote",
+      "sourceCode": "https://github.com/Geniusx6techtips/gx6-remote",
+      "summary": "Free unlimited remote desktop controller for Android",
+      "webSite": "https://github.com/Geniusx6techtips/gx6-remote",
+      "added": 1798497751000,
+      "icon": "com.geniusx6.gx6remote.7.png",
+      "packageName": "com.geniusx6.gx6remote",
+      "lastUpdated": 1798501866000,
+      "localized": {
+        "en-US": {
+          "description": "Control your computer from your Android phone: secure mouse, keyboard and video, native typing, phone-aware layout.\n\nCompletely free and unlimited: no tiers, no device or session limits, no account, no commercial-use detection. Self-host the relay for free, or connect directly. You need the GX6 Remote host on the computer you control \u2014 see the source repository.\n\nCreated by GeniusX6 (Adhip Pandey).\n\nGX6 Remote by GeniusX6 (Adhip Pandey) is an independent, unofficial app. It is not affiliated with, endorsed by, or sponsored by Google, Microsoft, or any remote-desktop vendor. All product and company names are trademarks of their respective owners and are used only to describe compatibility. Android is a trademark of Google LLC. Windows is a trademark of Microsoft.\n",
+          "icon": "icon_bwszHD6YvVcXfTYcYUR8vZt6oFz9gEt46nt5YDunuyk=.png",
+          "name": "GX6 Remote",
+          "summary": "Free unlimited remote desktop controller for Android",
+          "whatsNew": "New GX6 brand icon. In-app updater with changelog: background check, update prompt showing what changed, download inside the app, one Android Install tap. Free and unlimited remote desktop, by GeniusX6 (Adhip Pandey).\n"
+        }
+      }
+    },
+    {
+      "authorName": "GeniusX6 (Adhip Pandey)",
+      "categories": [
+        "System",
+        "Internet"
+      ],
+      "changelog": "https://github.com/Geniusx6techtips/Watchtower/releases",
+      "suggestedVersionName": "2.4.0",
+      "suggestedVersionCode": "8",
+      "description": "Self-hosted health dashboard and auto-fix manager for a Proxmox VE homelab with Home Assistant and a Docker media stack. One-page status with tap-through deep dives, Proxmox discs/SMART/tasks/updates, backup centre, Docker control and logs, widget and fingerprint lock.\n\nYou need your own GX6 Sentinel server on your homelab \u2014 see the source repository. Free and unlimited.\nCreated by GeniusX6 (Adhip Pandey).\n\nGX6 Sentinel by GeniusX6 (Adhip Pandey) is an independent, unofficial app. It is not affiliated with, endorsed by, or sponsored by the Home Assistant project or any other homelab vendor. All product and company names are trademarks of their respective owners and are used only to describe compatibility. GX6 Sentinel (formerly GX6 Watch Tower) is not containrrr/watchtower (the Docker image updater) or any other product named Watchtower, and is not affiliated with them.",
+      "issueTracker": "https://github.com/Geniusx6techtips/Watchtower/issues",
+      "license": "MIT",
+      "name": "GX6 Sentinel",
+      "sourceCode": "https://github.com/Geniusx6techtips/Watchtower",
+      "summary": "Homelab health dashboard for Proxmox and Home Assistant",
+      "webSite": "https://github.com/Geniusx6techtips/Watchtower",
+      "added": 1798497752000,
+      "icon": "com.geniusx6.watchtower.8.png",
+      "packageName": "com.geniusx6.watchtower",
+      "lastUpdated": 1798501866000,
+      "localized": {
+        "en-US": {
+          "description": "Self-hosted health dashboard and auto-fix manager for a Proxmox VE homelab with Home Assistant and a Docker media stack. One-page status with tap-through deep dives, Proxmox discs/SMART/tasks/updates, backup centre, Docker control and logs, widget and fingerprint lock.\n\nYou need your own GX6 Sentinel server on your homelab \u2014 see the source repository. Free and unlimited.\nCreated by GeniusX6 (Adhip Pandey).\n\nGX6 Sentinel by GeniusX6 (Adhip Pandey) is an independent, unofficial app. It is not affiliated with, endorsed by, or sponsored by the Home Assistant project or any other homelab vendor. All product and company names are trademarks of their respective owners and are used only to describe compatibility. GX6 Sentinel (formerly GX6 Watch Tower) is not containrrr/watchtower (the Docker image updater) or any other product named Watchtower, and is not affiliated with them.\n",
+          "icon": "icon_f_c9PjZzg7QouVPJ8isjoIJXlTyGsKzPXv_aR9aVL-k=.png",
+          "name": "GX6 Sentinel",
+          "summary": "Homelab health dashboard for Proxmox and Home Assistant",
+          "whatsNew": "Renamed GX6 Watch Tower to GX6 Sentinel (same app, same package, updates in place) with a new GX6 brand icon. In-app updater with changelog: background check, update prompt showing what changed, download inside the app, one Android Install tap. Free and unlimited, by GeniusX6 (Adhip Pandey).\n"
+        }
+      }
+    },
+    {
+      "authorName": "GeniusX6 (Adhip Pandey)",
+      "categories": [
+        "Internet",
+        "Connectivity"
+      ],
+      "changelog": "https://github.com/Geniusx6techtips/gx6-share/releases",
+      "suggestedVersionName": "1.0",
+      "suggestedVersionCode": "1",
+      "description": "GX6 Share by GeniusX6 (Adhip Pandey) sends photos, files and text between Android, iPhone and PC on the same home Wi-Fi. No account, no cloud, no compression.\n\nTap Start receiving and scan the QR code with the other device: iPhone and PC use their browser, nothing to install on their side. A 6-digit PIN pairs the session and the phone owner approves before anything is saved. Sending to another GX6 Share phone is SHA-256 verified, with discovery on your Wi-Fi or manual address entry.\n\nHonest security note: plain HTTP on your local network with PIN pairing and approval. Right for trusted home Wi-Fi, not public Wi-Fi. No ads, no account, no tracking, no analytics.\n\nFree and unlimited. Created by GeniusX6 (Adhip Pandey).\n\nGX6 Share by GeniusX6 (Adhip Pandey) is an independent, unofficial app. It is not affiliated with, endorsed by, or sponsored by Apple, Samsung or Google. All product and company names are trademarks of their respective owners and are used only to describe compatibility.",
+      "issueTracker": "https://github.com/Geniusx6techtips/gx6-share/issues",
+      "license": "MIT",
+      "name": "GX6 Share",
+      "sourceCode": "https://github.com/Geniusx6techtips/gx6-share",
+      "summary": "Send files Android/iPhone/PC on home Wi-Fi, no cloud",
+      "webSite": "https://github.com/Geniusx6techtips/gx6-share",
+      "added": 1798582506000,
+      "icon": "com.geniusx6.gx6share.1.png",
+      "packageName": "com.geniusx6.gx6share",
+      "lastUpdated": 1798582506000,
+      "localized": {
+        "en-US": {
+          "description": "GX6 Share by GeniusX6 (Adhip Pandey) sends photos, files and text between Android, iPhone and PC on the same home Wi-Fi. No account, no cloud, no compression.\n\nTap Start receiving and scan the QR code with the other device: iPhone and PC use their browser, nothing to install on their side. A 6-digit PIN pairs the session and the phone owner approves before anything is saved. Sending to another GX6 Share phone is SHA-256 verified, with discovery on your Wi-Fi or manual address entry.\n\nHonest security note: plain HTTP on your local network with PIN pairing and approval. Right for trusted home Wi-Fi, not public Wi-Fi. No ads, no account, no tracking, no analytics.\n\nFree and unlimited. Created by GeniusX6 (Adhip Pandey).\n\nGX6 Share by GeniusX6 (Adhip Pandey) is an independent, unofficial app. It is not affiliated with, endorsed by, or sponsored by Apple, Samsung or Google. All product and company names are trademarks of their respective owners and are used only to describe compatibility.\n",
+          "icon": "icon_kfBq2WEouqdi8bUfKA588PLhxdA0XGclcNnJRhVNnDI=.png",
+          "name": "GX6 Share",
+          "summary": "Send files Android/iPhone/PC on home Wi-Fi, no cloud",
+          "whatsNew": "GX6 Share 1.0: receive photos/files/text from iPhone/PC browser via QR + PIN, send to GX6 Share devices on your Wi-Fi with SHA-256 verify, share files for download and text both ways, approval before saving, history, in-app updates with changelog. Free and unlimited, no account, no cloud.\n"
+        }
+      }
+    },
+    {
+      "authorName": "GeniusX6 (Adhip Pandey)",
+      "categories": [
+        "Multimedia"
+      ],
+      "changelog": "https://github.com/Geniusx6techtips/gx6-sound/releases",
+      "suggestedVersionName": "1.2.0",
+      "suggestedVersionCode": "4",
+      "description": "GX Signature warm tuning for Android speakers \u2014 every feature unlocked for everyone. Phone scan recommends presets for your speakers, Volume Boost, per-band sliders with live curve, bass/width/loudness, compressor/limiter, per-output profiles, backup/restore, hearing-safety cap.\n\nFree and unlimited. No account, no ads, no subscriptions, no feature locks, no tracking.\nCreated by GeniusX6 (Adhip Pandey).\n\nGX6 Sound by GeniusX6 (Adhip Pandey) is an independent, unofficial app. It is not affiliated with, endorsed by, or sponsored by Apple, Google, or Samsung. All product and company names are trademarks of their respective owners and are used only to describe compatibility.",
+      "issueTracker": "https://github.com/Geniusx6techtips/gx6-sound/issues",
+      "license": "MIT",
+      "name": "GX6 Sound",
+      "sourceCode": "https://github.com/Geniusx6techtips/gx6-sound",
+      "summary": "Free equaliser with warm tuning and phone-scan presets",
+      "webSite": "https://github.com/Geniusx6techtips/gx6-sound",
+      "added": 1798497750000,
+      "icon": "com.geniusx6.gx6sound.4.png",
+      "packageName": "com.geniusx6.gx6sound",
+      "lastUpdated": 1798501865000,
+      "localized": {
+        "en-US": {
+          "description": "GX Signature warm tuning for Android speakers \u2014 every feature unlocked for everyone. Phone scan recommends presets for your speakers, Volume Boost, per-band sliders with live curve, bass/width/loudness, compressor/limiter, per-output profiles, backup/restore, hearing-safety cap.\n\nFree and unlimited. No account, no ads, no subscriptions, no feature locks, no tracking.\nCreated by GeniusX6 (Adhip Pandey).\n\nGX6 Sound by GeniusX6 (Adhip Pandey) is an independent, unofficial app. It is not affiliated with, endorsed by, or sponsored by Apple, Google, or Samsung. All product and company names are trademarks of their respective owners and are used only to describe compatibility.\n",
+          "icon": "icon_oY6wDSMpDd8zm93AbZ4HANc8YSo4kEZImWVuj5prG48=.png",
+          "name": "GX6 Sound",
+          "summary": "Free equaliser with warm tuning and phone-scan presets",
+          "whatsNew": "New GX6 brand icon. In-app updater with changelog: background check, update prompt showing what changed, download inside the app, one Android Install tap. Free and unlimited equaliser, by GeniusX6 (Adhip Pandey).\n"
+        }
+      }
+    }
+  ],
+  "packages": {
+    "com.geniusx6.gx6cam": [
+      {
+        "added": 1798501865000,
+        "apkName": "gx6-cam-v1.4-release.apk",
+        "features": [
+          "android.hardware.camera.any"
+        ],
+        "hash": "1c463269af25dbb67fe9fd7418b79d06902e404ae6521c98586870cd04290ee6",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "packageName": "com.geniusx6.gx6cam",
+        "sig": "2845e1efcbca1d9a78118f904446d253",
+        "signer": "18714e8fdfa959e86c14a28756c3f854ad0e519f267e9670cc36409e34a521f3",
+        "size": 1046992,
+        "targetSdkVersion": 34,
+        "uses-permission": [
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.RECORD_AUDIO",
+            null
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            28
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            28
+          ]
+        ],
+        "versionCode": 5,
+        "versionName": "1.4"
+      },
+      {
+        "added": 1798497751000,
+        "apkName": "gx6-cam-v1.3-release.apk",
+        "features": [
+          "android.hardware.camera.any"
+        ],
+        "hash": "06e4318cca31ea44b3e9572c5b6ca0a585cc23279261fec527511b25329c97a5",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "packageName": "com.geniusx6.gx6cam",
+        "sig": "2845e1efcbca1d9a78118f904446d253",
+        "signer": "18714e8fdfa959e86c14a28756c3f854ad0e519f267e9670cc36409e34a521f3",
+        "size": 1059280,
+        "targetSdkVersion": 34,
+        "uses-permission": [
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.RECORD_AUDIO",
+            null
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            28
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            28
+          ]
+        ],
+        "versionCode": 4,
+        "versionName": "1.3"
+      }
+    ],
+    "com.geniusx6.gx6find": [
+      {
+        "added": 1798582506000,
+        "apkName": "GX6-Find-v1.5.apk",
+        "hash": "86e9f6dfedc109161ea9b90fcfbfe70bfbd8ade0dc73ed2ca002d2c011e766c1",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "packageName": "com.geniusx6.gx6find",
+        "sig": "e08b0e1a86156dd101bfe9ef775dd2c8",
+        "signer": "0b8c6ff3508e77f91ceef3ba48aada369589eac12e55d2d4af82ef465a67288d",
+        "size": 969757,
+        "targetSdkVersion": 34,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.ACCESS_FINE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_COARSE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH_SCAN",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH_CONNECT",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH",
+            30
+          ],
+          [
+            "android.permission.BLUETOOTH_ADMIN",
+            30
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            null
+          ]
+        ],
+        "versionCode": 6,
+        "versionName": "1.5"
+      },
+      {
+        "added": 1798501864000,
+        "apkName": "GX6-Find-v1.4.apk",
+        "hash": "472b8371ee5b79476900b9bd43a211e30cae82bd3d29f6c8b4497b0d795bcc60",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "packageName": "com.geniusx6.gx6find",
+        "sig": "e08b0e1a86156dd101bfe9ef775dd2c8",
+        "signer": "0b8c6ff3508e77f91ceef3ba48aada369589eac12e55d2d4af82ef465a67288d",
+        "size": 965661,
+        "targetSdkVersion": 34,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.ACCESS_FINE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_COARSE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH_SCAN",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH_CONNECT",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH",
+            30
+          ],
+          [
+            "android.permission.BLUETOOTH_ADMIN",
+            30
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            null
+          ]
+        ],
+        "versionCode": 5,
+        "versionName": "1.4"
+      },
+      {
+        "added": 1798497750000,
+        "apkName": "GX6-Find-v1.3.apk",
+        "hash": "7fe587aa27c3b87fb850c73efccd154c2cfadf296cf398e2feb88e4c3231adfe",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "packageName": "com.geniusx6.gx6find",
+        "sig": "e08b0e1a86156dd101bfe9ef775dd2c8",
+        "signer": "0b8c6ff3508e77f91ceef3ba48aada369589eac12e55d2d4af82ef465a67288d",
+        "size": 907395,
+        "targetSdkVersion": 34,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.ACCESS_FINE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_COARSE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH_SCAN",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH_CONNECT",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH",
+            30
+          ],
+          [
+            "android.permission.BLUETOOTH_ADMIN",
+            30
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            null
+          ]
+        ],
+        "versionCode": 4,
+        "versionName": "1.3"
+      }
+    ],
+    "com.geniusx6.gx6remote": [
+      {
+        "added": 1798501866000,
+        "apkName": "gx6-remote-v1.6-release.apk",
+        "hash": "ab5f7a48bc9b911b70338555167a505976ca635c47147d08349c240d23e38210",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "packageName": "com.geniusx6.gx6remote",
+        "sig": "5391c9124461fda9ffc44e72d1892645",
+        "signer": "378583eda3bf95e22b6bbda4ea1fbdca156c427137adae10b342766977934509",
+        "size": 1069871,
+        "targetSdkVersion": 34,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            null
+          ]
+        ],
+        "versionCode": 7,
+        "versionName": "1.6"
+      },
+      {
+        "added": 1798497751000,
+        "apkName": "gx6-remote-v1.5-release.apk",
+        "hash": "827378a6cb56bd640be7e3db531eacee6e28f0b4470991ff7f755f19a603c8fb",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "packageName": "com.geniusx6.gx6remote",
+        "sig": "5391c9124461fda9ffc44e72d1892645",
+        "signer": "378583eda3bf95e22b6bbda4ea1fbdca156c427137adae10b342766977934509",
+        "size": 1356591,
+        "targetSdkVersion": 34,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ]
+        ],
+        "versionCode": 6,
+        "versionName": "1.5"
+      }
+    ],
+    "com.geniusx6.gx6share": [
+      {
+        "added": 1798582506000,
+        "apkName": "GX6-Share-v1.0.apk",
+        "hash": "fc995c9c6b515d3de657af3489ca2925c7076da1aa5361a9fed98653b4ca58e9",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "packageName": "com.geniusx6.gx6share",
+        "sig": "d84ad2d05261d798a074910ddfa33d02",
+        "signer": "1fd8330701dc4cedbfd2190816af4e89f58c5a9e6ee44b441b8ddb937ad96149",
+        "size": 891195,
+        "targetSdkVersion": 34,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.ACCESS_WIFI_STATE",
+            null
+          ],
+          [
+            "android.permission.CHANGE_WIFI_MULTICAST_STATE",
+            null
+          ],
+          [
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            null
+          ]
+        ],
+        "versionCode": 1,
+        "versionName": "1.0"
+      }
+    ],
+    "com.geniusx6.gx6sound": [
+      {
+        "added": 1798501865000,
+        "apkName": "GX6-Sound-v1.2.0.apk",
+        "hash": "c3ab6bdb0ecea6e0cc659c928902d6a97e478b61f3fe92a657896e9ad6ffead3",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "packageName": "com.geniusx6.gx6sound",
+        "sig": "38689297d8dfc48b677d646d7894b7e7",
+        "signer": "03a60f6cf18cd63b5974b0b7027b3c62d7ca084e69213b3f537391b8cd81a094",
+        "size": 920083,
+        "targetSdkVersion": 34,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.MODIFY_AUDIO_SETTINGS",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ]
+        ],
+        "versionCode": 4,
+        "versionName": "1.2.0"
+      },
+      {
+        "added": 1798497750000,
+        "apkName": "GX6-Sound-v1.1.0.apk",
+        "hash": "8a9aa103729f7068bf24ab7c35d7a3e931035c1e8ad60218bfb0acddfabf15c8",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "packageName": "com.geniusx6.gx6sound",
+        "sig": "38689297d8dfc48b677d646d7894b7e7",
+        "signer": "03a60f6cf18cd63b5974b0b7027b3c62d7ca084e69213b3f537391b8cd81a094",
+        "size": 977427,
+        "targetSdkVersion": 34,
+        "uses-permission": [
+          [
+            "android.permission.MODIFY_AUDIO_SETTINGS",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ]
+        ],
+        "versionCode": 3,
+        "versionName": "1.1.0"
+      }
+    ],
+    "com.geniusx6.watchtower": [
+      {
+        "added": 1798501866000,
+        "apkName": "watchtower-v2.4.0-release.apk",
+        "hash": "581836068b60fdf1734fad6550dfbb31f9a92a0224e1d333aaaeaa21e6a953e9",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "packageName": "com.geniusx6.watchtower",
+        "sig": "a64f34167bb6cbad8db192f3f42d8183",
+        "signer": "18612cee4675d3caec552c4e7fa316974a8ab739c7ce902d73b851b2b0d317c6",
+        "size": 936869,
+        "targetSdkVersion": 34,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.USE_BIOMETRIC",
+            null
+          ],
+          [
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            null
+          ]
+        ],
+        "versionCode": 8,
+        "versionName": "2.4.0"
+      },
+      {
+        "added": 1798497752000,
+        "apkName": "watchtower-v2.3.0-release.apk",
+        "hash": "c50328c975574e6e25be0851178ea85554cb605050669374fe13f88639e87075",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "packageName": "com.geniusx6.watchtower",
+        "sig": "a64f34167bb6cbad8db192f3f42d8183",
+        "signer": "18612cee4675d3caec552c4e7fa316974a8ab739c7ce902d73b851b2b0d317c6",
+        "size": 1227685,
+        "targetSdkVersion": 34,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.USE_BIOMETRIC",
+            null
+          ]
+        ],
+        "versionCode": 7,
+        "versionName": "2.3.0"
+      }
+    ]
+  }
+}

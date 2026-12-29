@@ -1,0 +1,1 @@
+New GX6 brand icon and independent-app wording throughout, with a clear notice that the Apple-device page depends on Apple's non-free iCloud service. In-app updater with changelog: background check, update prompt showing what changed, download inside the app, one Android Install tap. Free and unlimited, by GeniusX6 (Adhip Pandey).

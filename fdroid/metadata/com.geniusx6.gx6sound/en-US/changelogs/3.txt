@@ -1,0 +1,1 @@
+Modern tabs (Home, Presets, Equaliser, Scan, Settings), privacy-minimal phone scan, GX Signature Warm/Bass/Voice presets with saved settings migrated, backup/restore, hearing-safety cap, Quick Settings tile and widget.

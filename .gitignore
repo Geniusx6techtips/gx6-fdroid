@@ -1,0 +1,14 @@
+# NEVER publish these: repo index signing key + passwords
+fdroid/config.yml
+fdroid/keystore.p12
+*.keystore
+*.p12
+# Local tooling
+.venv/
+__pycache__/
+# fdroidserver scratch
+fdroid/tmp/
+fdroid/cache/
+.publish-manifest.prev.txt
+fdroid/repo/status/
+.publish-manifest.txt

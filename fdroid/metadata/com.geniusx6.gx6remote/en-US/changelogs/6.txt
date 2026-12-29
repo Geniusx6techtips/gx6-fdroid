@@ -1,0 +1,1 @@
+Professional Android UI polish: GX design system everywhere, hero connect screen with trust chips and recent devices, session HUD with live stats, floating keyboard button and slide-up panels. No protocol or keyboard change.

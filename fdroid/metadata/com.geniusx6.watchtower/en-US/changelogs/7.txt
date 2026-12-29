@@ -1,0 +1,1 @@
+GX design system (red/green/black), unique eye icon, polished UI across the app. Release-signed APK: if you were on an old debug-signed build, uninstall it once, then install this; later releases upgrade in place.

@@ -1,0 +1,1 @@
+Stay signed in: sign in once on Apple's page and the session is saved harder on your phone — across closing the app, restarting the phone and updates — so reopening goes straight to your devices. Apple sign-in popups fixed, Settings shows saved-session status, plain message if Apple expires it. Password never stored. Free and unlimited, by GeniusX6 (Adhip Pandey).

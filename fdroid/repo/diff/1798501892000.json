@@ -1,0 +1,154 @@
+{
+  "repo": {
+    "timestamp": 1798582506000,
+    "categories": {
+      "Connectivity": {
+        "name": {
+          "en-US": "Connectivity"
+        }
+      }
+    }
+  },
+  "packages": {
+    "com.geniusx6.gx6find": {
+      "metadata": {
+        "lastUpdated": 1798582506000
+      },
+      "versions": {
+        "86e9f6dfedc109161ea9b90fcfbfe70bfbd8ade0dc73ed2ca002d2c011e766c1": {
+          "added": 1798582506000,
+          "file": {
+            "name": "/GX6-Find-v1.5.apk",
+            "sha256": "86e9f6dfedc109161ea9b90fcfbfe70bfbd8ade0dc73ed2ca002d2c011e766c1",
+            "size": 969757
+          },
+          "manifest": {
+            "versionName": "1.5",
+            "versionCode": 6,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 34
+            },
+            "signer": {
+              "sha256": [
+                "0b8c6ff3508e77f91ceef3ba48aada369589eac12e55d2d4af82ef465a67288d"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.BLUETOOTH_SCAN"
+              },
+              {
+                "name": "android.permission.BLUETOOTH_CONNECT"
+              },
+              {
+                "name": "android.permission.BLUETOOTH",
+                "maxSdkVersion": 30
+              },
+              {
+                "name": "android.permission.BLUETOOTH_ADMIN",
+                "maxSdkVersion": 30
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeNet": {
+              "en-US": "Depends on Apple's non-free iCloud service for the Apple-device page"
+            }
+          }
+        }
+      }
+    },
+    "com.geniusx6.gx6share": {
+      "metadata": {
+        "added": 1798582506000,
+        "categories": [
+          "Internet",
+          "Connectivity"
+        ],
+        "changelog": "https://github.com/Geniusx6techtips/gx6-share/releases",
+        "issueTracker": "https://github.com/Geniusx6techtips/gx6-share/issues",
+        "lastUpdated": 1798582506000,
+        "license": "MIT",
+        "sourceCode": "https://github.com/Geniusx6techtips/gx6-share",
+        "webSite": "https://github.com/Geniusx6techtips/gx6-share",
+        "authorName": "GeniusX6 (Adhip Pandey)",
+        "name": {
+          "en-US": "GX6 Share"
+        },
+        "summary": {
+          "en-US": "Send files Android/iPhone/PC on home Wi-Fi, no cloud"
+        },
+        "description": {
+          "en-US": "GX6 Share by GeniusX6 (Adhip Pandey) sends photos, files and text between Android, iPhone and PC on the same home Wi-Fi. No account, no cloud, no compression.\n\nTap Start receiving and scan the QR code with the other device: iPhone and PC use their browser, nothing to install on their side. A 6-digit PIN pairs the session and the phone owner approves before anything is saved. Sending to another GX6 Share phone is SHA-256 verified, with discovery on your Wi-Fi or manual address entry.\n\nHonest security note: plain HTTP on your local network with PIN pairing and approval. Right for trusted home Wi-Fi, not public Wi-Fi. No ads, no account, no tracking, no analytics.\n\nFree and unlimited. Created by GeniusX6 (Adhip Pandey).\n\nGX6 Share by GeniusX6 (Adhip Pandey) is an independent, unofficial app. It is not affiliated with, endorsed by, or sponsored by Apple, Samsung or Google. All product and company names are trademarks of their respective owners and are used only to describe compatibility."
+        },
+        "icon": {
+          "en-US": {
+            "name": "/com.geniusx6.gx6share/en-US/icon_kfBq2WEouqdi8bUfKA588PLhxdA0XGclcNnJRhVNnDI=.png",
+            "sha256": "91f06ad96128baa762f1b51f280e7cf0f2e1c5d0345c672570d9c946154d9c32",
+            "size": 27545
+          }
+        },
+        "preferredSigner": "1fd8330701dc4cedbfd2190816af4e89f58c5a9e6ee44b441b8ddb937ad96149"
+      },
+      "versions": {
+        "fc995c9c6b515d3de657af3489ca2925c7076da1aa5361a9fed98653b4ca58e9": {
+          "added": 1798582506000,
+          "file": {
+            "name": "/GX6-Share-v1.0.apk",
+            "sha256": "fc995c9c6b515d3de657af3489ca2925c7076da1aa5361a9fed98653b4ca58e9",
+            "size": 891195
+          },
+          "manifest": {
+            "versionName": "1.0",
+            "versionCode": 1,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 34
+            },
+            "signer": {
+              "sha256": [
+                "1fd8330701dc4cedbfd2190816af4e89f58c5a9e6ee44b441b8ddb937ad96149"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.ACCESS_WIFI_STATE"
+              },
+              {
+                "name": "android.permission.CHANGE_WIFI_MULTICAST_STATE"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
