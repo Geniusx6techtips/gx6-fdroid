@@ -1,0 +1,1 @@
+Reach GX6 — new name (formerly GX6 Remote), same app, settings kept. Professional polish: GX design system, light/dark, one-time tips (Got it / Show next time), clearer loading/empty/error/offline states, 48dp targets, tidier Settings/About/licences, host web UI reskinned (host 1.7.0). Remote control and updater unchanged. Free and unlimited, by GeniusX6 (Adhip Pandey).

@@ -1,0 +1,1 @@
+Professional redesign: one-time tip sheet (Got it / Show next time) instead of the giant banner, GX app bar with signed-in chip, full-screen Apple page, polished tabs/cards, dark mode, offline retry. Samsung Pass / Google Password Manager autofill enabled so your phone can save your Apple login — the app never stores your password. Session and settings kept.

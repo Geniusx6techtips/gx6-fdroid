@@ -25,12 +25,13 @@ and updates automatically, with its changelog shown per version:
 
 | App | Package | Version here | Source |
 |---|---|---|---|
-| GX6 Find | `com.geniusx6.gx6find` | 1.5 (6) | [gx6-find](https://github.com/Geniusx6techtips/gx6-find) |
-| GX6 Share | `com.geniusx6.gx6share` | 1.0 (1) | [gx6-share](https://github.com/Geniusx6techtips/gx6-share) |
-| GX6 Remote | `com.geniusx6.gx6remote` | 1.6 (7) | [gx6-remote](https://github.com/Geniusx6techtips/gx6-remote) |
-| GX6 Cam | `com.geniusx6.gx6cam` | 1.4 (5) | [gx6-cam](https://github.com/Geniusx6techtips/gx6-cam) |
-| GX6 Sound | `com.geniusx6.gx6sound` | 1.2.0 (4) | [gx6-sound](https://github.com/Geniusx6techtips/gx6-sound) |
-| GX6 Sentinel | `com.geniusx6.watchtower` | 2.4.0 (8) | [Watchtower](https://github.com/Geniusx6techtips/Watchtower) |
+| Aura GX6 | `com.geniusx6.gx6launcher` | 1.0 (1) | [gx6-launcher](https://github.com/Geniusx6techtips/gx6-launcher) |
+| Find GX6 | `com.geniusx6.gx6find` | 1.7 (8) | [gx6-find](https://github.com/Geniusx6techtips/gx6-find) |
+| Share GX6 | `com.geniusx6.gx6share` | 1.1 (2) | [gx6-share](https://github.com/Geniusx6techtips/gx6-share) |
+| Reach GX6 | `com.geniusx6.gx6remote` | 1.7 (8) | [gx6-remote](https://github.com/Geniusx6techtips/gx6-remote) |
+| Lens GX6 | `com.geniusx6.gx6cam` | 1.5 (6) | [gx6-cam](https://github.com/Geniusx6techtips/gx6-cam) |
+| Tune GX6 | `com.geniusx6.gx6sound` | 1.3.0 (5) | [gx6-sound](https://github.com/Geniusx6techtips/gx6-sound) |
+| Guard GX6 | `com.geniusx6.watchtower` | 2.5.0 (9) | [Watchtower](https://github.com/Geniusx6techtips/Watchtower) |
 
 GX6 Turbo is Linux/Windows desktop software, so it is not in this
 Android repo — get it from
@@ -38,9 +39,9 @@ Android repo — get it from
 
 Every APK here is the same release-signed APK published on each app's
 GitHub releases (same signing key per app), so F-Droid updates install
-over GitHub installs and vice versa. GX6 Find depends on Apple's non-free iCloud service for the
+over GitHub installs and vice versa. Find GX6 depends on Apple's non-free iCloud service for the
 Apple-device page (NonFreeNet) — see its description for the honest limit.
-GX6 Sentinel was formerly GX6 Watch Tower (same package, updates in place);
+Guard GX6 was formerly GX6 Sentinel / GX6 Watch Tower (same package, updates in place);
 it is not containrrr/watchtower or any other product named Watchtower. No ads, no accounts, no tracking in any GX6 app.
 
 ## Publish an update + changelog (same steps every app)

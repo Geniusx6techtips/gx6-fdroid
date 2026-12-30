@@ -1,0 +1,1 @@
+Tune GX6 — new name (formerly GX6 Sound), same app, settings kept. Professional polish: GX design system, light/dark, 48dp targets, loading/empty/error states, one-time tips (Got it / Show next time), tidier Settings/About/licences. EQ, presets and updater unchanged. Free and unlimited, by GeniusX6 (Adhip Pandey).

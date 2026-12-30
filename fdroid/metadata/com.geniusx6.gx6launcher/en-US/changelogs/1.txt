@@ -1,0 +1,1 @@
+First release: premium look for cheap Android phones, free. Copy old layout (wizard, permitted favorites, backup-file import), multi-page home + dock pages, themes/icon packs, per-area icon resize, large folders, drawer tabs, search, assignable gestures, widgets resize+stack, badges, lock layout, full backup/restore. By GeniusX6 (Adhip Pandey), free and unlimited.

@@ -1,10 +1,12 @@
-GX6 Find by GeniusX6 (Adhip Pandey) helps you find your people and devices from your Android phone: Home Assistant people/devices on a map, saved Google Maps sharing links, and a nearby Bluetooth item scan.
+Find GX6 by GeniusX6 (Adhip Pandey) helps you find your people and devices from your Android phone: Home Assistant people/devices on a map, saved Google Maps sharing links, and a nearby Bluetooth item scan.
 
-For your Apple devices, GX6 Find opens Apple's own iCloud Find My page inside the app. Sign in once on Apple's own page; the session is saved on this phone only, protected by your phone lock, so reopening goes straight to Apple's page. GX6 Find never sees or stores your Apple password.
+For your Apple devices, Find GX6 opens Apple's own iCloud Find My page inside the app. Sign in once on Apple's own page; the session is saved on this phone only, protected by your phone lock, so reopening goes straight to Apple's page. Find GX6 never sees or stores your Apple password.
 
 Honest limit (NonFreeNet): this app depends on Apple's non-free iCloud service for the Apple-device page. Apple gives Android no Find My API, so no Android app can truly join Apple's Find My network, and AirTags do not appear on iCloud.com (Apple's rule). Apple controls the saved session and may ask you to sign in again sometimes.
+
+Same app, new name Find GX6 (formerly GX6 Find) — installs in place, settings/data kept.
 
 Free and unlimited. No ads, no GX6 account, no tracking, no analytics.
 Created by GeniusX6 (Adhip Pandey).
 
-GX6 Find by GeniusX6 (Adhip Pandey) is an independent, unofficial app. It is not affiliated with, endorsed by, or sponsored by Apple, Google, Samsung, or the Home Assistant project. All product and company names are trademarks of their respective owners and are used only to describe compatibility. Apple, Find My, iPhone, AirTag and AirPods are trademarks of Apple Inc. iCloud is a service mark of Apple Inc.
+Find GX6 by GeniusX6 (Adhip Pandey) is an independent, unofficial app. It is not affiliated with, endorsed by, or sponsored by Apple, Google, Samsung, or the Home Assistant project. All product and company names are trademarks of their respective owners and are used only to describe compatibility. Apple, Find My, iPhone, AirTag and AirPods are trademarks of Apple Inc. iCloud is a service mark of Apple Inc.
