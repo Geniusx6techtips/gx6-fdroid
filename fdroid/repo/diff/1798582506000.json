@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1798665511000
+    "timestamp": 1798666250000
   },
   "packages": {
     "com.geniusx6.gx6cam": {
@@ -148,7 +148,7 @@
         ],
         "changelog": "https://github.com/Geniusx6techtips/gx6-launcher/releases",
         "issueTracker": "https://github.com/Geniusx6techtips/gx6-launcher/issues",
-        "lastUpdated": 1798665511000,
+        "lastUpdated": 1798666250000,
         "license": "MIT",
         "sourceCode": "https://github.com/Geniusx6techtips/gx6-launcher",
         "webSite": "https://github.com/Geniusx6techtips/gx6-launcher",
@@ -203,6 +203,44 @@
         "preferredSigner": "de7d6f3d38111888710b4de95ab4c536c77b2910ccec08f159c950a970965ae5"
       },
       "versions": {
+        "4d122300453a52daadae50128e3cf696f5e619db1e717bee2b31cbe5a130cb51": {
+          "added": 1798666250000,
+          "file": {
+            "name": "/GX6-Launcher-v1.1.0.apk",
+            "sha256": "4d122300453a52daadae50128e3cf696f5e619db1e717bee2b31cbe5a130cb51",
+            "size": 1046843
+          },
+          "manifest": {
+            "versionName": "1.1.0",
+            "versionCode": 4,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 34
+            },
+            "signer": {
+              "sha256": [
+                "de7d6f3d38111888710b4de95ab4c536c77b2910ccec08f159c950a970965ae5"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.SET_WALLPAPER"
+              },
+              {
+                "name": "android.permission.FLASHLIGHT"
+              }
+            ]
+          }
+        },
         "9ed2822619b60c92d961e976f0fa05f82d12461b89179a57a0ba6622f024610c": {
           "added": 1798665511000,
           "file": {

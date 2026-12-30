@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1798665511000,
+    "timestamp": 1798666250000,
     "version": 20002,
     "name": "GX6 Apps",
     "icon": "fdroid-icon.png",
@@ -18,8 +18,8 @@
         "System"
       ],
       "changelog": "https://github.com/Geniusx6techtips/gx6-launcher/releases",
-      "suggestedVersionName": "1.0.2",
-      "suggestedVersionCode": "3",
+      "suggestedVersionName": "1.1.0",
+      "suggestedVersionCode": "4",
       "description": "Aura GX6 by GeniusX6 (Adhip Pandey) gives any cheap Android phone a premium look \u2014 free.\n\nCopy your old launcher layout as close as Android allows: setup wizard, permitted favorites providers, or import your old launcher's exported backup file (home/dock/folder/screen order kept for installed apps), plus a smart starter layout. Android's sandbox blocks reading another launcher's private layout directly, and live widgets cannot move between launchers \u2014 Aura GX6 says so honestly in-app.\n\nMulti-page home (1-5 pages, infinite scroll option) and two dock pages on your real wallpaper, grid 3-6 x 4-8, padding, wallpaper dim/optional blur, search-bar styles. Themes: light/dark/AMOLED/auto, accent and custom colours, system fonts, label size/bold/shadow, dock/drawer/folder styles, original icon shapes and standard icon-pack support, separate icon resize for home/dock/drawer/folder, per-app rename and custom icon.\n\nFolders including large folders that show apps inside. Drawer tabs (All/Recent/Frequent/Groups/Hidden), sort options, app library by category, search across apps, contacts (optional permission), settings and actions. Assignable gestures: swipe, double-tap, pinch, two-finger and per-icon swipe; optional accessibility service for lock/shade/recents/screenshot (cannot read your screen). Widgets with resize and stack, notification badges/dots via optional Notification Access (counts only), lock layout, hide apps, app shortcuts (open or pin), quick toggles, and clock/battery/weather/calendar cards (weather needs no API key or account \u2014 it opens your weather app or searches your city).\n\nFull backup/restore of layout and settings as one JSON file, with share, auto backup restore points and schedule. No ads, no account, no tracking. The only internet use is the optional update check against GitHub Releases. Free and unlimited, smooth on cheap 2-3 GB RAM phones, Android 7.0+.\n\nAura GX6 by GeniusX6 (Adhip Pandey) is an independent, unofficial app. It is not affiliated with, endorsed by, or sponsored by Apple, Samsung, Google, Huawei or any other launcher maker. All features are original implementations; no other launcher's code, assets or trade dress is copied.",
       "issueTracker": "https://github.com/Geniusx6techtips/gx6-launcher/issues",
       "license": "MIT",
@@ -28,9 +28,9 @@
       "summary": "Premium look for cheap Android phones \u2014 free home screen",
       "webSite": "https://github.com/Geniusx6techtips/gx6-launcher",
       "added": 1798631743000,
-      "icon": "com.geniusx6.gx6launcher.3.png",
+      "icon": "com.geniusx6.gx6launcher.4.png",
       "packageName": "com.geniusx6.gx6launcher",
-      "lastUpdated": 1798665511000,
+      "lastUpdated": 1798666250000,
       "localized": {
         "en-US": {
           "description": "Aura GX6 by GeniusX6 (Adhip Pandey) gives any cheap Android phone a premium look \u2014 free.\n\nCopy your old launcher layout as close as Android allows: setup wizard, permitted favorites providers, or import your old launcher's exported backup file (home/dock/folder/screen order kept for installed apps), plus a smart starter layout. Android's sandbox blocks reading another launcher's private layout directly, and live widgets cannot move between launchers \u2014 Aura GX6 says so honestly in-app.\n\nMulti-page home (1-5 pages, infinite scroll option) and two dock pages on your real wallpaper, grid 3-6 x 4-8, padding, wallpaper dim/optional blur, search-bar styles. Themes: light/dark/AMOLED/auto, accent and custom colours, system fonts, label size/bold/shadow, dock/drawer/folder styles, original icon shapes and standard icon-pack support, separate icon resize for home/dock/drawer/folder, per-app rename and custom icon.\n\nFolders including large folders that show apps inside. Drawer tabs (All/Recent/Frequent/Groups/Hidden), sort options, app library by category, search across apps, contacts (optional permission), settings and actions. Assignable gestures: swipe, double-tap, pinch, two-finger and per-icon swipe; optional accessibility service for lock/shade/recents/screenshot (cannot read your screen). Widgets with resize and stack, notification badges/dots via optional Notification Access (counts only), lock layout, hide apps, app shortcuts (open or pin), quick toggles, and clock/battery/weather/calendar cards (weather needs no API key or account \u2014 it opens your weather app or searches your city).\n\nFull backup/restore of layout and settings as one JSON file, with share, auto backup restore points and schedule. No ads, no account, no tracking. The only internet use is the optional update check against GitHub Releases. Free and unlimited, smooth on cheap 2-3 GB RAM phones, Android 7.0+.\n\nAura GX6 by GeniusX6 (Adhip Pandey) is an independent, unofficial app. It is not affiliated with, endorsed by, or sponsored by Apple, Samsung, Google, Huawei or any other launcher maker. All features are original implementations; no other launcher's code, assets or trade dress is copied.\n",
@@ -44,7 +44,7 @@
             "05-settings-light.png"
           ],
           "summary": "Premium look for cheap Android phones \u2014 free home screen",
-          "whatsNew": "Crash fix: safe-mode fallback home if anything fails to draw, crash log in Settings (view/share), every optional startup feature guarded (cards, widgets, icons, dock, dialogs), corrupt layout data sanitised instead of closing the launcher. Installs over 1.0.1, layout stays.\n"
+          "whatsNew": "Professional home redesign: clear wallpaper (no white wash), normal-size icons, slim Search apps pill, elegant clock, frosted dock, tiny page dots. Giant bottom buttons, page arrows and Dock label removed \u2014 swipe up for apps, long-press empty space for edit/settings. Your layout and themes are kept.\n"
         }
       }
     },
@@ -593,6 +593,42 @@
       }
     ],
     "com.geniusx6.gx6launcher": [
+      {
+        "added": 1798666250000,
+        "apkName": "GX6-Launcher-v1.1.0.apk",
+        "hash": "4d122300453a52daadae50128e3cf696f5e619db1e717bee2b31cbe5a130cb51",
+        "hashType": "sha256",
+        "minSdkVersion": 24,
+        "packageName": "com.geniusx6.gx6launcher",
+        "sig": "91203fc2aebaf04b3176013f5bb1ee82",
+        "signer": "de7d6f3d38111888710b4de95ab4c536c77b2910ccec08f159c950a970965ae5",
+        "size": 1046843,
+        "targetSdkVersion": 34,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.SET_WALLPAPER",
+            null
+          ],
+          [
+            "android.permission.FLASHLIGHT",
+            null
+          ]
+        ],
+        "versionCode": 4,
+        "versionName": "1.1.0"
+      },
       {
         "added": 1798665511000,
         "apkName": "GX6-Launcher-v1.0.2.apk",
