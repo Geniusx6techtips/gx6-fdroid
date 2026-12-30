@@ -14,7 +14,7 @@
       }
     },
     "address": "https://geniusx6techtips.github.io/gx6-fdroid/fdroid/repo",
-    "timestamp": 1798662847000,
+    "timestamp": 1798665511000,
     "categories": {
       "Connectivity": {
         "name": {
@@ -508,7 +508,7 @@
         ],
         "changelog": "https://github.com/Geniusx6techtips/gx6-launcher/releases",
         "issueTracker": "https://github.com/Geniusx6techtips/gx6-launcher/issues",
-        "lastUpdated": 1798662846000,
+        "lastUpdated": 1798665511000,
         "license": "MIT",
         "sourceCode": "https://github.com/Geniusx6techtips/gx6-launcher",
         "webSite": "https://github.com/Geniusx6techtips/gx6-launcher",
@@ -563,6 +563,44 @@
         "preferredSigner": "de7d6f3d38111888710b4de95ab4c536c77b2910ccec08f159c950a970965ae5"
       },
       "versions": {
+        "9ed2822619b60c92d961e976f0fa05f82d12461b89179a57a0ba6622f024610c": {
+          "added": 1798665511000,
+          "file": {
+            "name": "/GX6-Launcher-v1.0.2.apk",
+            "sha256": "9ed2822619b60c92d961e976f0fa05f82d12461b89179a57a0ba6622f024610c",
+            "size": 1046843
+          },
+          "manifest": {
+            "versionName": "1.0.2",
+            "versionCode": 3,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 34
+            },
+            "signer": {
+              "sha256": [
+                "de7d6f3d38111888710b4de95ab4c536c77b2910ccec08f159c950a970965ae5"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.SET_WALLPAPER"
+              },
+              {
+                "name": "android.permission.FLASHLIGHT"
+              }
+            ]
+          }
+        },
         "7fb4c3f68a03168a817b4faa83844a7c0381964718016e24a565856efe685fef": {
           "added": 1798662846000,
           "file": {

@@ -25,7 +25,7 @@ and updates automatically, with its changelog shown per version:
 
 | App | Package | Version here | Source |
 |---|---|---|---|
-| Aura GX6 | `com.geniusx6.gx6launcher` | 1.0.1 (2) | [gx6-launcher](https://github.com/Geniusx6techtips/gx6-launcher) |
+| Aura GX6 | `com.geniusx6.gx6launcher` | 1.0.2 (3) | [gx6-launcher](https://github.com/Geniusx6techtips/gx6-launcher) |
 | Find GX6 | `com.geniusx6.gx6find` | 1.7 (8) | [gx6-find](https://github.com/Geniusx6techtips/gx6-find) |
 | Share GX6 | `com.geniusx6.gx6share` | 1.1 (2) | [gx6-share](https://github.com/Geniusx6techtips/gx6-share) |
 | Reach GX6 | `com.geniusx6.gx6remote` | 1.7 (8) | [gx6-remote](https://github.com/Geniusx6techtips/gx6-remote) |
