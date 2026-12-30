@@ -25,12 +25,12 @@ and updates automatically, with its changelog shown per version:
 
 | App | Package | Version here | Source |
 |---|---|---|---|
-| Aura GX6 | `com.geniusx6.gx6launcher` | 1.0 (1) | [gx6-launcher](https://github.com/Geniusx6techtips/gx6-launcher) |
+| Aura GX6 | `com.geniusx6.gx6launcher` | 1.0.1 (2) | [gx6-launcher](https://github.com/Geniusx6techtips/gx6-launcher) |
 | Find GX6 | `com.geniusx6.gx6find` | 1.7 (8) | [gx6-find](https://github.com/Geniusx6techtips/gx6-find) |
 | Share GX6 | `com.geniusx6.gx6share` | 1.1 (2) | [gx6-share](https://github.com/Geniusx6techtips/gx6-share) |
 | Reach GX6 | `com.geniusx6.gx6remote` | 1.7 (8) | [gx6-remote](https://github.com/Geniusx6techtips/gx6-remote) |
 | Lens GX6 | `com.geniusx6.gx6cam` | 1.5 (6) | [gx6-cam](https://github.com/Geniusx6techtips/gx6-cam) |
-| Tune GX6 | `com.geniusx6.gx6sound` | 1.3.0 (5) | [gx6-sound](https://github.com/Geniusx6techtips/gx6-sound) |
+| Tune GX6 | `com.geniusx6.gx6sound` | 1.3.1 (6) | [gx6-sound](https://github.com/Geniusx6techtips/gx6-sound) |
 | Guard GX6 | `com.geniusx6.watchtower` | 2.5.0 (9) | [Watchtower](https://github.com/Geniusx6techtips/Watchtower) |
 
 GX6 Turbo is Linux/Windows desktop software, so it is not in this

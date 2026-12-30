@@ -1,0 +1,103 @@
+{
+  "repo": {
+    "timestamp": 1798662847000
+  },
+  "packages": {
+    "com.geniusx6.gx6launcher": {
+      "metadata": {
+        "lastUpdated": 1798662846000
+      },
+      "versions": {
+        "7fb4c3f68a03168a817b4faa83844a7c0381964718016e24a565856efe685fef": {
+          "added": 1798662846000,
+          "file": {
+            "name": "/GX6-Launcher-v1.0.1.apk",
+            "sha256": "7fb4c3f68a03168a817b4faa83844a7c0381964718016e24a565856efe685fef",
+            "size": 1038651
+          },
+          "manifest": {
+            "versionName": "1.0.1",
+            "versionCode": 2,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 34
+            },
+            "signer": {
+              "sha256": [
+                "de7d6f3d38111888710b4de95ab4c536c77b2910ccec08f159c950a970965ae5"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.SET_WALLPAPER"
+              },
+              {
+                "name": "android.permission.FLASHLIGHT"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "com.geniusx6.gx6sound": {
+      "metadata": {
+        "lastUpdated": 1798662846000
+      },
+      "versions": {
+        "d8108fa0eb230d5dc21609b83f7691574ca425b3874721581f39b557a51abb71": {
+          "added": 1798662846000,
+          "file": {
+            "name": "/GX6-Sound-v1.3.1.apk",
+            "sha256": "d8108fa0eb230d5dc21609b83f7691574ca425b3874721581f39b557a51abb71",
+            "size": 936467
+          },
+          "manifest": {
+            "versionName": "1.3.1",
+            "versionCode": 6,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 34
+            },
+            "signer": {
+              "sha256": [
+                "03a60f6cf18cd63b5974b0b7027b3c62d7ca084e69213b3f537391b8cd81a094"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.MODIFY_AUDIO_SETTINGS"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
