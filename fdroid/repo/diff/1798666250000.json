@@ -1,13 +1,51 @@
 {
   "repo": {
-    "timestamp": 1798714291000
+    "timestamp": 1798714834000
   },
   "packages": {
     "com.geniusx6.gx6launcher": {
       "metadata": {
-        "lastUpdated": 1798714290000
+        "lastUpdated": 1798714834000
       },
       "versions": {
+        "2623691354519430542e605d254f343e45b6f078322e1911c6e486ebec32bb22": {
+          "added": 1798714834000,
+          "file": {
+            "name": "/GX6-Launcher-v3.0.0.apk",
+            "sha256": "2623691354519430542e605d254f343e45b6f078322e1911c6e486ebec32bb22",
+            "size": 1083707
+          },
+          "manifest": {
+            "versionName": "3.0.0",
+            "versionCode": 6,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 34
+            },
+            "signer": {
+              "sha256": [
+                "de7d6f3d38111888710b4de95ab4c536c77b2910ccec08f159c950a970965ae5"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.SET_WALLPAPER"
+              },
+              {
+                "name": "android.permission.FLASHLIGHT"
+              }
+            ]
+          }
+        },
         "cd4661db11e2b8a1e6a3cc76f5cdfeed1c7f6253033c60be9e33ea215c1b60d3": {
           "added": 1798714290000,
           "file": {
